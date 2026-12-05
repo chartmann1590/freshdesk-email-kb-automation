@@ -2,11 +2,12 @@
   "events": [
     {
       "signals": [
-        "integration-help",
-        "group:Technical Support"
+        "access-issue",
+        "account-billing",
+        "group:Account & Billing"
       ],
-      "ticket_id": 219,
-      "ts": 1793476944.4947224
+      "ticket_id": 220,
+      "ts": 1796450180.5242205
     }
   ],
   "last_alert": {}
