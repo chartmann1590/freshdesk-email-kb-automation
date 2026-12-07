@@ -2,12 +2,11 @@
   "events": [
     {
       "signals": [
-        "access-issue",
-        "account-billing",
-        "group:Account & Billing"
+        "churn-risk",
+        "group:Technical Support"
       ],
-      "ticket_id": 220,
-      "ts": 1796450180.5242205
+      "ticket_id": 221,
+      "ts": 1796670452.920105
     }
   ],
   "last_alert": {}
